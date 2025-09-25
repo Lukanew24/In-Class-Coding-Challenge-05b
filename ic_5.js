@@ -19,5 +19,23 @@ const cart = [
 const customerType = "member";
 
 function getCategoryDiscount(category) {
-    
+    switch (category) {
+        case value: "gear"
+             return .1
+        break
+         case value: "apparel"
+             return .15
+        break
+         case value: "snacks"
+             return .08
+        break
+     case value: "access"
+             return .05
+        break
+        default:
+            return 0
+            break;
+    }
 }
+
+console.log(getCategoryDiscount("gear"))
