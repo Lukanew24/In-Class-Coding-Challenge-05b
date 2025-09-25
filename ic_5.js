@@ -19,40 +19,44 @@ const cart = [
 const customerType = "member";
 
 function getCategoryDiscount(category) {
-    switch (category) {
-        case value: "gear"
-             return .1
-        break
-         case value: "apparel"
-             return .15
-        break
-         case value: "snacks"
-             return .08
-        break
-     case value: "access"
-             return .05
-        break
-        default:
-            return 0
-            break;
-    }
+  switch (category) {
+    case "gear":
+      return 0.10;
+    case "apparel":
+      return 0.15;
+    case "snacks":
+      return 0.08;
+    case "access":
+      return 0.05;
+    default:
+      return 0;
+  }
 }
-console.log(getCategoryDiscount("gear"))
 
-//Task 2
+console.log("gear discount:", getCategoryDiscount("gear")); // 0.1
+
+// Task 2
 function priceAfterCategoryDiscount(product) {
-let rate = getCategoryDiscount(product.category)
-return product.price * (1-rate)    
+  const rate = getCategoryDiscount(product.category);
+  return product.price * (1 - rate);
 }
 
-console.log(priceAfterCategoryDiscount(product[0]))
-//Task 3
+console.log(
+  "price after discount (products[0]):",
+  priceAfterCategoryDiscount(products[0]).toFixed(2)
+); 
+
+// Task 3
 function findProductByID(id) {
-    for (let p of products) {
-        if (p.id === id)
-            return p;
+  for (const p of products) {
+    if (p.id === id) return p;
+  }
+  return null;
+}
+
+function lineItemTotal(cartItem) {
+    const product = findProductByID(cartItem.productId)
+    if (product === null || product === undefined ) {
         
     }
-    return null;
-    
 }
