@@ -37,5 +37,13 @@ function getCategoryDiscount(category) {
             break;
     }
 }
-
 console.log(getCategoryDiscount("gear"))
+
+//Task 2
+function priceAfterCategoryDiscount(product) {
+let rate = getCategoryDiscount(product.category)
+return product.price * (1-rate)    
+}
+
+console.log(priceAfterCategoryDiscount(product[0]))
+//Task 3
