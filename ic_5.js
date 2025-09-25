@@ -47,3 +47,12 @@ return product.price * (1-rate)
 
 console.log(priceAfterCategoryDiscount(product[0]))
 //Task 3
+function findProductByID(id) {
+    for (let p of products) {
+        if (p.id === id)
+            return p;
+        
+    }
+    return null;
+    
+}
